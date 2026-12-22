@@ -18,13 +18,13 @@ The 80/20 AI Flip: How This Workflow Saves Hours
 In this step-by-step masterclass, Stacy La demonstrates how a visual AI workspace (like Poppy AI) automates 80%–90% of the heavy lifting so you can focus on growth. Instead of juggling dozens of messy linear chats in ChatGPT or Claude, everything lives on one connected visual board:
 
 1. Problem First, Never a Broad Niche (Under 10 Minutes): Run an AI interview prompt based on what you already know. The AI searches live web demand to hand you high-converting, specific problems people are actively trying to fix.
-2.  
+  
 3. Smart Product Matching: Whether you choose low-ticket impulse buys, high-ticket items ($200–$2,500+), or recurring SaaS subscriptions (where 100 referrals at $15/mo equals $1,500/mo on autopilot), AI pulls verified affiliate programs and signup links for you.
-4. 
+ 
 5. The 3-Minute Landing Page: Forget coding for days. Connect your problem sheet and product sheet to an AI chat node to generate a clean "link-in-bio" page complete with affiliate links, an email capture box, and legal disclosures.
-6. 
+ 
 7. Viral Content Without Copying: Use the built-in Outlier Finder to spot videos getting 2x to 100x more views than normal. Pair those winning structures with a custom Brand Identity Sheet so the AI writes scripts, carousels, and Pinterest pins that actually sound like you—not robotic AI slop.
-8. 
+ 
 Quick FAQ for Beginners
 
 "Do I need thousands of followers first?"
